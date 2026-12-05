@@ -69,4 +69,4 @@ python -m unittest discover -s tests -v
 
 Não é necessário processar a base original para executar a análise. Caso seja preciso regenerar o CSV, mantenha `data/Mortalidade_Geral_2024.csv` e execute `filtrar_traduzir.ipynb`. O dicionário de referência está em `data/Dicionario_SIM_2025.pdf`.
 
-A preparação converte códigos ignorados, traduz a idade para anos completos e classifica a circunstância do óbito usando o campo original e o Capítulo XX da CID-10. As limitações de cobertura, ausências e classificação estão discutidas no notebook e em `explicacao.md`.
+A preparação converte códigos ignorados, traduz a idade para anos completos e classifica a circunstância do óbito usando o campo original e o Capítulo XX da CID-10. As limitações de cobertura, ausências e classificação estão discutidas no notebook.
