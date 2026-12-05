@@ -1,0 +1,17 @@
+# Análise de dados e estatística
+numpy
+pandas
+scipy
+
+# Visualização
+matplotlib>=3.9
+seaborn
+plotly>=5.24
+
+# Dashboards
+streamlit>=1.68
+
+# Ambiente para executar os notebooks
+jupyter
+nbformat
+nbconvert
